@@ -1,3 +1,23 @@
 body.in-kosik.fvStudio-Classic .fvDoplnek {
   margin-top: 20px;
 }
+
+@media (min-width: 1200px) and (min-height: 640px) {
+  .cart-row>.sidebar-in-cart {
+    position: sticky;
+    top: 139px;
+    /* Alfa's sticky header (88px) + 15px gutter */
+    align-self: flex-start;
+    max-height: calc(100vh - 154px);
+    overflow-y: auto;
+    transition-duration: .3s;
+  }
+
+  .scrolled-custom.scrolled-down body:not(.header-hover) .cart-row>.sidebar-in-cart {
+    top: 103px;
+  }
+
+  .scrolled-custom body:not(.header-hover) .cart-row>.sidebar-in-cart {
+    top: 139px;
+  }
+}
