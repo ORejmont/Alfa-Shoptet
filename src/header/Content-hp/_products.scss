@@ -249,7 +249,7 @@
   }
 }
 
-.type-index .products-block {
+.type-index:not(.slick-active-custom) .products-block {
   justify-content: center;
 }
 
