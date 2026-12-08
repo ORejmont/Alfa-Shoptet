@@ -568,8 +568,11 @@
         margin-bottom: 15px;
 
         .btn {
-          height: 45px;
+          min-height: 45px;
           margin-right: 5px;
+          padding-top: 5px;
+          padding-bottom: 5px;
+          border-radius: 22.5px;
         }
 
         .quantity input {
