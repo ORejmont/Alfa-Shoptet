@@ -50,16 +50,13 @@
 
     &.listItemsTotal {
       margin-right: auto;
+      gap: 3px;
     }
 
     @media (max-width: 767px) {
       &.listItemsTotal {
         display: none;
       }
-    }
-
-    strong {
-      margin-right: 3px;
     }
   }
 
